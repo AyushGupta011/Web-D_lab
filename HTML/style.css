@@ -1,0 +1,158 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+}
+
+/* Top Frame Styles */
+.top-frame-body {
+    background-color: #333;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid white;
+    border-right: 1px solid white;
+    padding: 0 20px;
+    height: 100%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    gap: 10rem;
+}
+.main-nav{
+width: 100%;
+border: 2px solid white;
+display: flex;
+padding-right: 1rem;
+justify-content: space-around;
+border-right: 1px solid white;
+gap: 10rem;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Left Frame Styles */
+.left-frame-body {
+    background-color: #f4f4f4;
+}
+
+.category-nav h3 {
+    margin-top: 0;
+}
+
+.category-nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.category-nav ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.category-nav ul li a:hover {
+    background-color: #ddd;
+}
+
+/* Main Frame Styles */
+.main-frame-body {
+    background-color: #fff;
+    color: #333;
+}
+
+.content-container {
+    padding: 20px;
+    height: max-content;
+}
+
+/* Login Form Styles */
+.login-form table {
+    border-spacing: 10px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    padding: 8px;
+    width: 200px;
+}
+
+.login-form input[type="submit"],
+.login-form input[type="reset"] {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Catalogue Table Styles */
+.catalogue-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.catalogue-table th, .catalogue-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.catalogue-table th {
+    background-color: #f2f2f2;
+}
+
+.catalogue-table img {
+    max-width: 100px;
+    height: auto;
+}
+
+.catalogue-table button {
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.catalogue-table button:hover {
+    background-color: #0056b3;
+}
+/* Layout Styles */
+
+
+    .nav-link{
+        display: flex;
+        align-items: center;
+        height: 100%;
+        padding-top: 5rem;
+      grid-column: span 2;
+    }
+    .top{
+        width: 10rem;
+        height: 20rem;
+    }
+    .left{
+        width: 10rem;
+        height:min-content;
+    }
+    .main{
+        width: auto;
+        height:fit-content;
+    }
